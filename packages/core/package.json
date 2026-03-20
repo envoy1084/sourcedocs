@@ -4,7 +4,7 @@
     "@effect/platform": "^0.94.0",
     "@effect/platform-node": "^0.104.0",
     "c12": "^3.3.3",
-    "effect": "^3.19.13",
+    "effect": "^3.20.0",
     "glob": "^13.0.0"
   },
   "description": "",

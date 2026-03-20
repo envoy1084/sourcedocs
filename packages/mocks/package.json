@@ -2,7 +2,7 @@
   "author": "Vedant Chainani <vedant@envoy1084.xyz>",
   "dependencies": {
     "@effect/platform": "^0.94.0",
-    "effect": "^3.19.13",
+    "effect": "^3.20.0",
     "memfs": "^4.51.1"
   },
   "description": "",
