@@ -10,7 +10,7 @@
     "turbo": "^2.7.2",
     "typescript": "^5.9.3",
     "vite-tsconfig-paths": "^6.0.3",
-    "vitest": "^4.0.16"
+    "vitest": "^4.1.0"
   },
   "name": "sourcedocs",
   "packageManager": "pnpm@10.26.2",
